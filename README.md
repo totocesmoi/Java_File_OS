@@ -28,3 +28,7 @@ Le projet est structuré selon une approche modulaire :
 1. Compilez le projet.
 2. Exécutez la classe `ExplorerApp`.
 3. Entrez les commandes dans l'interface textuelle.
+
+## Produced by
+- MANON-MAZA Noann
+- MUZARD Thomas
